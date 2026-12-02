@@ -18,7 +18,6 @@ import Products from './pages/Products.jsx'
 import Services from './pages/Services.jsx'
 import StudentPortal from './pages/StudentPortal.jsx'
 import NotFound from './pages/NotFound.jsx'
-import Australia from './pages/Australia'
 import { CurrencyProvider } from './lib/CurrencyContext.jsx'
 import { AuthProvider } from './lib/AuthContext.jsx'
 import Dashboard from './pages/Dashboard.jsx'
@@ -57,7 +56,6 @@ export default function App() {
                 <Route path="/solutions/educational-institutes" element={<EducationalSolutions />} />
                 <Route path="/student-portal" element={<StudentPortal />} />
                 <Route path="/dashboard" element={<Dashboard />} />
-                <Route path="/australia" element={<Australia />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>

@@ -161,4 +161,18 @@ export const courses = [
     paymentLinkINR: null,
     paymentLinkUSD: 'https://paypal.me/Arjunova/4USD',
   },
+  {
+    slug: 'Laws',
+    category: 'Law',
+    name: 'Law subjects',
+    tagline: 'Be ready for all the exams',
+    rating: 4.2,
+    overview:
+      'Sctructured Classes from the courtroom.',
+    faculty: ['Law practisinor'],
+    priceINR: '₹550 / hr',
+    priceUSD: '$10 / hr',
+    paymentLinkINR: null,
+    paymentLinkUSD: 'https://paypal.me/Arjunova/10USD',
+  },
 ]
