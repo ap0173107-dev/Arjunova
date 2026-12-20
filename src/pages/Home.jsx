@@ -8,6 +8,7 @@ import { Eyebrow } from '../components/ui.jsx'
 import { courses } from '../data/courses.js'
 import { faculty, testimonials, blogPosts, events } from '../data/content.js'
 import Seo from '../components/seo.jsx'
+import { TrustStrip, HowItWorks } from '../components/HomeExtras.jsx'
 
 const pillars = [
   {
@@ -56,11 +57,6 @@ function FaqItem({ item }) {
   const [open, setOpen] = useState(false)
   return (
     <div className="border-b border-border/10 py-5">
-      <Seo
-  title="Online Tutoring — CBSE, ICSE, Cambridge, IB, JEE, NEET"
-  description="Arjunova offers online tuition for Class 1–12, JEE, NEET, Cambridge and IB — live classes with expert faculty, for Indian and international students."
-  path="/"
-/>
       <button
         onClick={() => setOpen((o) => !o)}
         className="w-full flex items-center justify-between text-left gap-4"
@@ -78,8 +74,13 @@ function FaqItem({ item }) {
 export default function Home() {
   return (
     <div>
+      <Seo
+        title="Online Tutoring — CBSE, ICSE, Cambridge, IB, JEE, NEET"
+        description="Arjunova offers online tuition for Class 1–12, JEE, NEET, Cambridge and IB — live classes with expert faculty, for Indian and international students."
+        path="/"
+      />
       {/* HERO */}
-      <section className="relative overflow-hidden pt-16 pb-20 md:pt-24 md:pb-28">
+      <section className="hero-glow relative overflow-hidden pt-10 pb-12 md:pt-16 md:pb-16">
         <div className="container-page grid lg:grid-cols-[1.1fr_0.9fr] gap-14 items-center">
           <Reveal>
             <Eyebrow>Learn · Innovate · Excel</Eyebrow>
@@ -108,7 +109,7 @@ export default function Home() {
                 Book a Free Demo
               </Link>
             </div>
-            <div className="mt-12 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3">
               {heroChips.map((c) => (
                 <span
                   key={c.label}
@@ -164,8 +165,10 @@ export default function Home() {
         </div>
       </section>
 
+      <TrustStrip />
+
       {/* WHY ARJUNOVA */}
-      <section className="py-20 md:py-28 border-t border-border/10">
+      <section className="py-14 md:py-20 border-t border-border/10">
         <div className="container-page">
           <Reveal>
             <Eyebrow>Why Arjunova</Eyebrow>
@@ -173,7 +176,7 @@ export default function Home() {
               Coaching with a technology company's discipline.
             </h2>
           </Reveal>
-          <div className="mt-14 grid md:grid-cols-3 gap-6">
+          <div className="mt-8 grid md:grid-cols-3 gap-6">
             {pillars.map((p, i) => (
               <Reveal key={p.title} delay={i * 0.08}>
                 <div className="rounded-3xl border border-border/10 p-7 h-full bg-bg-elevated/50">
@@ -190,7 +193,7 @@ export default function Home() {
       </section>
 
       {/* COURSES OVERVIEW */}
-      <section className="py-20 md:py-28 border-t border-border/10">
+      <section className="py-14 md:py-20 border-t border-border/10">
         <div className="container-page">
           <Reveal className="flex flex-wrap items-end justify-between gap-6">
             <div>
@@ -201,7 +204,7 @@ export default function Home() {
               View all courses <ArrowUpRight className="w-4 h-4" />
             </Link>
           </Reveal>
-          <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {courses.slice(0, 6).map((c, i) => (
               <Reveal key={c.slug} delay={i * 0.05}>
                 <CourseCard course={c} />
@@ -211,8 +214,10 @@ export default function Home() {
         </div>
       </section>
 
+      <HowItWorks />
+
       {/* STUDENT SUCCESS / TESTIMONIALS */}
-      <section className="py-20 md:py-28 border-t border-border/10">
+      <section className="py-14 md:py-20 border-t border-border/10 bg-bg-elevated/40">
         <div className="container-page">
           <Reveal>
             <Eyebrow>Student Success</Eyebrow>
@@ -220,7 +225,7 @@ export default function Home() {
               In their words.
             </h2>
           </Reveal>
-          <div className="mt-12 grid md:grid-cols-2 gap-6">
+          <div className="mt-8 grid md:grid-cols-2 gap-6">
             {testimonials.map((t, i) => (
               <Reveal key={t.tag} delay={i * 0.06}>
                 <div className="glass rounded-3xl p-7 h-full">
@@ -234,7 +239,7 @@ export default function Home() {
       </section>
 
       {/* FEATURED FACULTY */}
-      <section className="py-20 md:py-28 border-t border-border/10">
+      <section className="py-14 md:py-20 border-t border-border/10">
         <div className="container-page">
           <Reveal className="flex flex-wrap items-end justify-between gap-6">
             <div>
@@ -245,7 +250,7 @@ export default function Home() {
               Meet the full team <ArrowUpRight className="w-4 h-4" />
             </Link>
           </Reveal>
-          <div className="mt-12 flex gap-5 overflow-x-auto pb-4 snap-x -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-4 md:overflow-visible">
+          <div className="mt-8 flex gap-5 overflow-x-auto pb-4 snap-x -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-4 md:overflow-visible">
             {faculty.slice(0, 4).map((f, i) => (
               <Reveal key={f.role} delay={i * 0.05} className="snap-start shrink-0 w-64 md:w-auto">
                 <div className="rounded-3xl border border-border/10 p-6 h-full bg-bg-elevated/50">
@@ -263,7 +268,7 @@ export default function Home() {
       </section>
 
       {/* UPCOMING BATCHES / EVENTS */}
-      <section className="py-20 md:py-28 border-t border-border/10">
+      <section className="py-14 md:py-20 border-t border-border/10 bg-bg-elevated/40">
         <div className="container-page">
           <Reveal>
             <Eyebrow>Upcoming Batches</Eyebrow>
@@ -271,7 +276,7 @@ export default function Home() {
               Reserve your seat before the batch fills.
             </h2>
           </Reveal>
-          <div className="mt-12 grid md:grid-cols-3 gap-6">
+          <div className="mt-8 grid md:grid-cols-3 gap-6">
             {events.map((e, i) => (
               <Reveal key={e.title} delay={i * 0.06}>
                 <div className="rounded-3xl border border-border/10 p-6 h-full flex flex-col">
@@ -288,7 +293,7 @@ export default function Home() {
       </section>
 
       {/* LATEST BLOGS */}
-      <section className="py-20 md:py-28 border-t border-border/10">
+      <section className="py-14 md:py-20 border-t border-border/10">
         <div className="container-page">
           <Reveal className="flex flex-wrap items-end justify-between gap-6">
             <div>
@@ -299,7 +304,7 @@ export default function Home() {
               Visit the blog <ArrowUpRight className="w-4 h-4" />
             </Link>
           </Reveal>
-          <div className="mt-12 grid md:grid-cols-3 gap-6">
+          <div className="mt-8 grid md:grid-cols-3 gap-6">
             {blogPosts.slice(0, 3).map((b, i) => (
               <Reveal key={b.slug} delay={i * 0.06}>
                 <Link to="/blog" className="block rounded-3xl border border-border/10 p-6 h-full hover:border-nova/40 transition-colors">
@@ -315,7 +320,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 md:py-28 border-t border-border/10">
+      <section className="py-14 md:py-20 border-t border-border/10">
         <div className="container-page grid lg:grid-cols-[0.8fr_1.2fr] gap-12">
           <Reveal>
             <Eyebrow>FAQ</Eyebrow>
@@ -336,7 +341,7 @@ export default function Home() {
       </section>
 
       {/* CTA BANNER */}
-      <section className="pb-24 md:pb-32">
+      <section className="pb-14 md:pb-20">
         <div className="container-page">
           <Reveal>
             <div className="relative overflow-hidden rounded-[2.5rem] bg-[#1B2130] text-white p-10 md:p-16 text-center">

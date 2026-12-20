@@ -33,6 +33,9 @@ export default {
         spinSlowReverse: {
           to: { transform: 'rotate(-360deg)' },
         },
+        marquee: {
+          to: { transform: 'translateX(-50%)' },
+        },
         pulseRing: {
           '0%': { transform: 'scale(0.9)', opacity: '0.6' },
           '80%, 100%': { transform: 'scale(1.6)', opacity: '0' },
@@ -42,6 +45,7 @@ export default {
         drift: 'drift 7s ease-in-out infinite',
         spinSlow: 'spinSlow 40s linear infinite',
         spinSlowReverse: 'spinSlowReverse 60s linear infinite',
+        marquee: 'marquee 45s linear infinite',
         pulseRing: 'pulseRing 2.4s cubic-bezier(0.2,0.6,0.4,1) infinite',
       },
     },

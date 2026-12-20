@@ -4,6 +4,8 @@ import { ThemeProvider } from './lib/ThemeContext.jsx'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 import ChatWidget from './components/ChatWidget.jsx'
+import AnnouncementBar from './components/AnnouncementBar.jsx'
+import FloatingActions from './components/FloatingActions.jsx'
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Courses from './pages/Courses.jsx'
@@ -38,6 +40,7 @@ export default function App() {
         <AuthProvider>
           <ScrollToTop />
           <div className="min-h-screen flex flex-col">
+            <AnnouncementBar />
             <Navbar />
             <main className="flex-1">
               <Routes>
@@ -61,6 +64,7 @@ export default function App() {
             </main>
             <Footer />
             <ChatWidget />
+            <FloatingActions />
           </div>
         </AuthProvider>
       </CurrencyProvider>

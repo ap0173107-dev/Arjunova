@@ -108,3 +108,18 @@ body {
   background: rgb(var(--mist) / 0.4);
   border-radius: 6px;
 }
+
+/* Soft colour wash behind the hero so the first screen isn't flat */
+.hero-glow {
+  isolation: isolate;
+}
+.hero-glow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(55% 60% at 85% 0%, rgb(var(--nova) / 0.14), transparent 70%),
+    radial-gradient(45% 55% at 0% 100%, rgb(var(--arjuna) / 0.12), transparent 70%);
+}
